@@ -1,7 +1,7 @@
 ex1();
 //ex2FetchApi();
 //ex3AsyncAwaitAndFetch();
-ex4AsyncSimple();
+//ex4AsyncSimple();
 
 // Functions
 
