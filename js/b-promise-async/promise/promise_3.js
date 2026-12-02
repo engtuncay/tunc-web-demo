@@ -1,3 +1,4 @@
+// browserdaki ajax işlemleri için fetch kullanılır.
 // fetch, Node.js 18 ve sonraki sürümlerde yerleşik olarak kullanılabilir.
 let url_1 = 'https://jsonplaceholder.typicode.com/todos/1'
 
@@ -22,7 +23,6 @@ JSONPlaceholder is a free online REST API that you can use
 whenever you need some fake data. It's great for tutorials,
 testing new libraries, sharing code examples, ...
 */
-
 
 async function outer1() {
   console.log('program starts...')
