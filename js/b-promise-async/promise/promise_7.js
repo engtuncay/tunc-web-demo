@@ -27,11 +27,13 @@ let arr = [po1,po2,po3]
 //     .catch((err)=>{console.log(err)})
 // // })
 
+// En hızlı tamamlanan promise'i döner, diğerleri beklenmez
 // let fastest = Promise.race(arr)
 // fastest
 // .then((val)=>{console.log(val)})
 // .catch((err)=>{console.log(err)})
 
+// Tüm promise'lerin durumunu bekler ve sonuçları döner
 // Promise.allSettled(arr)
 // .then((val)=>{
 //     val.forEach((item)=>{
@@ -39,6 +41,8 @@ let arr = [po1,po2,po3]
 //     })
 // })
 
+
+// Tüm promise'ler başarılı olursa sonuçları döner, herhangi biri başarısız olursa catch bloğu çalışır
 // Promise.all(arr)
 // .then((val)=>{
 //     val.forEach((item)=>{
